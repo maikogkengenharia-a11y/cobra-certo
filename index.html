@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cobra Certo — Nunca mais trabalhe no prejuízo</title>
+<meta name="description" content="7 mapas mentais pra montar seu preço em minutos, passar orçamento profissional e parar de trabalhar no prejuízo. Pra pintor, eletricista, pedreiro e carpinteiro.">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18253790282"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18253790282');
+</script>
+
+<style>
+  @font-face { font-family:'Archivo Black'; src:url('fonts/archivo-black-latin-400-normal.woff2') format('woff2'); font-weight:400; font-display:swap; }
+  @font-face { font-family:'Archivo'; src:url('fonts/archivo-latin-400-normal.woff2') format('woff2'); font-weight:400; font-display:swap; }
+  @font-face { font-family:'Archivo'; src:url('fonts/archivo-latin-600-normal.woff2') format('woff2'); font-weight:600; font-display:swap; }
+  @font-face { font-family:'Archivo'; src:url('fonts/archivo-latin-800-normal.woff2') format('woff2'); font-weight:800; font-display:swap; }
+  @font-face { font-family:'Barlow Condensed'; src:url('fonts/barlow-condensed-latin-600-normal.woff2') format('woff2'); font-weight:600; font-display:swap; }
+  @font-face { font-family:'Barlow Condensed'; src:url('fonts/barlow-condensed-latin-800-normal.woff2') format('woff2'); font-weight:800; font-display:swap; }
+
+  :root{
+    --amarelo:#FFC400;
+    --preto:#17181C;
+    --grafite:#22242A;
+    --concreto:#F4F5F2;
+    --cinza:#5A5D66;
+    --verde:#1E9E5A;
+    --vermelho:#D93B3B;
+    --branco:#fff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{ font-family:'Archivo',sans-serif; background:var(--concreto); color:var(--preto); font-size:17px; line-height:1.55; }
+  .wrap{ max-width:520px; margin:0 auto; padding:0 22px; }
+  section{ padding:44px 0; }
+
+  .fita{ height:12px; background:repeating-linear-gradient(-45deg, var(--amarelo) 0 16px, var(--preto) 16px 32px); }
+
+  .eyebrow{ font-family:'Barlow Condensed'; font-weight:800; text-transform:uppercase; letter-spacing:2.5px; font-size:15px; color:var(--cinza); margin-bottom:10px; }
+  h1{ font-family:'Archivo Black'; font-size:clamp(34px,9vw,44px); line-height:1.04; text-transform:uppercase; }
+  h2{ font-family:'Archivo Black'; font-size:clamp(26px,7vw,32px); line-height:1.1; text-transform:uppercase; margin-bottom:14px; }
+  .marca-amarela{ background:var(--amarelo); padding:0 6px; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+
+  /* HERO */
+  .hero{ background:var(--preto); color:var(--branco); padding:40px 0 48px; }
+  .hero .eyebrow{ color:var(--amarelo); }
+  .hero h1 span{ color:var(--amarelo); }
+  .hero .sub{ font-size:18px; color:#C9CBD2; margin:16px 0 8px; }
+  .hero .sub b{ color:#fff; }
+  .preco-hero{ font-family:'Barlow Condensed'; font-weight:600; font-size:19px; color:#C9CBD2; margin:14px 0 20px; }
+  .preco-hero b{ font-family:'Archivo Black'; font-size:30px; color:var(--amarelo); }
+  .preco-hero s{ color:#7A7D86; }
+
+  .cta{ display:block; width:100%; background:var(--amarelo); color:var(--preto); text-align:center; font-family:'Archivo Black'; font-size:19px; text-transform:uppercase; text-decoration:none; padding:18px 20px; border-radius:14px; border:3px solid var(--preto); box-shadow:0 5px 0 #0009; }
+  .cta:active{ transform:translateY(3px); box-shadow:0 2px 0 #0009; }
+  .microcopy{ text-align:center; font-size:13.5px; color:var(--cinza); margin-top:10px; }
+  .hero .microcopy{ color:#8B8E97; }
+
+  ul.dor{ list-style:none; margin:16px 0; }
+  ul.dor li{ padding:10px 0 10px 34px; position:relative; border-bottom:1px solid #D8DAD4; }
+  ul.dor li::before{ content:'✕'; position:absolute; left:2px; top:10px; color:var(--vermelho); font-weight:800; }
+
+  ul.check{ list-style:none; margin:16px 0; }
+  ul.check li{ padding:9px 0 9px 34px; position:relative; }
+  ul.check li::before{ content:'✓'; position:absolute; left:2px; top:9px; color:var(--verde); font-weight:800; font-size:19px; }
+  ul.check li b{ font-weight:800; }
+
+  .card{ background:var(--branco); border:2.5px solid var(--preto); border-radius:16px; padding:20px; box-shadow:5px 5px 0 rgba(23,24,28,.15); margin:14px 0; }
+
+  /* lista dos mapas */
+  .mapa-item{ display:flex; gap:14px; align-items:flex-start; padding:12px 0; border-bottom:1.5px solid #E3E5E0; }
+  .mapa-item:last-child{ border-bottom:none; }
+  .mapa-item .n{ font-family:'Archivo Black'; font-size:26px; color:var(--amarelo); -webkit-text-stroke:1.6px var(--preto); min-width:30px; line-height:1.1; }
+  .mapa-item h4{ font-family:'Barlow Condensed'; font-weight:800; font-size:19px; text-transform:uppercase; letter-spacing:.3px; }
+  .mapa-item p{ font-size:15px; color:var(--cinza); line-height:1.45; }
+
+  /* oferta / stack */
+  .oferta{ background:var(--preto); color:var(--branco); }
+  .stack{ border:2.5px solid var(--amarelo); border-radius:16px; padding:22px 20px; }
+  .stack .linha{ display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed #3A3D45; font-size:15.5px; }
+  .stack .linha span:last-child{ color:#8B8E97; white-space:nowrap; }
+  .stack .total{ border-bottom:none; padding-top:14px; font-family:'Barlow Condensed'; font-weight:800; font-size:20px; text-transform:uppercase; }
+  .stack .hoje{ text-align:center; margin-top:6px; }
+  .stack .hoje s{ color:#7A7D86; font-size:17px; }
+  .stack .hoje b{ display:block; font-family:'Archivo Black'; font-size:44px; color:var(--amarelo); line-height:1.1; }
+  .stack .hoje small{ color:#C9CBD2; font-size:14px; }
+
+  /* depoimentos */
+  .depo{ background:var(--branco); border:2px solid var(--preto); border-radius:14px; padding:16px; margin:12px 0; box-shadow:4px 4px 0 rgba(23,24,28,.12); }
+  .depo .quem{ display:flex; align-items:center; gap:10px; margin-bottom:8px; }
+  .depo .foto{ width:42px; height:42px; border-radius:50%; background:var(--amarelo); border:2px solid var(--preto); display:flex; align-items:center; justify-content:center; font-family:'Archivo Black'; }
+  .depo b{ font-size:15px; }
+  .depo .oficio{ font-size:13px; color:var(--cinza); }
+  .depo p{ font-size:15px; }
+  .placeholder{ opacity:.55; border-style:dashed; }
+
+  /* objeções e FAQ */
+  details{ background:var(--branco); border:2px solid var(--preto); border-radius:12px; margin:10px 0; overflow:hidden; }
+  summary{ font-weight:800; font-size:15.5px; padding:14px 16px; cursor:pointer; list-style:none; position:relative; padding-right:40px; }
+  summary::after{ content:'+'; position:absolute; right:16px; top:10px; font-family:'Archivo Black'; font-size:22px; color:var(--amarelo); -webkit-text-stroke:1.2px var(--preto); }
+  details[open] summary::after{ content:'–'; }
+  details p{ padding:0 16px 14px; font-size:15px; color:#2A2C33; }
+
+  .garantia{ display:flex; gap:16px; align-items:center; }
+  .selo{ min-width:86px; height:86px; border-radius:50%; background:var(--amarelo); border:3px solid var(--preto); display:flex; flex-direction:column; align-items:center; justify-content:center; font-family:'Archivo Black'; box-shadow:4px 4px 0 rgba(23,24,28,.15); }
+  .selo b{ font-size:28px; line-height:1; }
+  .selo span{ font-family:'Barlow Condensed'; font-weight:800; font-size:12px; text-transform:uppercase; }
+
+  .urgencia{ background:var(--amarelo); border-top:3px solid var(--preto); border-bottom:3px solid var(--preto); padding:26px 0; }
+  .urgencia p{ font-weight:600; }
+
+  .ps{ font-size:15.5px; }
+  .ps b{ font-weight:800; }
+
+  footer{ background:var(--preto); color:#8B8E97; font-size:12.5px; padding:26px 0 90px; text-align:center; line-height:1.6; }
+
+  /* barra fixa */
+  .barra-fixa{ position:fixed; bottom:0; left:0; right:0; background:var(--preto); padding:10px 14px calc(10px + env(safe-area-inset-bottom)); display:flex; align-items:center; gap:12px; z-index:50; border-top:3px solid var(--amarelo); }
+  .barra-fixa .p{ color:#fff; font-family:'Barlow Condensed'; font-weight:600; font-size:14px; line-height:1.15; }
+  .barra-fixa .p b{ font-family:'Archivo Black'; font-size:20px; color:var(--amarelo); display:block; }
+  .barra-fixa a{ flex:1; background:var(--amarelo); color:var(--preto); text-align:center; font-family:'Archivo Black'; font-size:14.5px; text-transform:uppercase; text-decoration:none; padding:13px 10px; border-radius:10px; }
+
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} }
+</style>
+</head>
+<body>
+
+<div class="fita"></div>
+
+<!-- ===== 1. HEADLINE + 2. SUBHEADLINE + 3. ABERTURA + 4. CTA PRIMÁRIO ===== -->
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Pra pintor, eletricista, pedreiro e carpinteiro</p>
+    <h1>Você trabalha o mês inteiro. <span>Cadê o dinheiro?</span></h1>
+    <p class="sub">O problema não é o seu serviço — é o seu preço. O <b>Cobra Certo</b> te entrega a fórmula pronta pra montar orçamento em minutos e <b>nunca mais trabalhar no prejuízo.</b></p>
+    <p class="sub" style="font-size:16px;">São 7 mapas mentais direto no seu celular: sem aula, sem enrolação, sem palavra difícil. Você abre, segue com o dedo e cobra com segurança.</p>
+    <p class="preco-hero"><s>de R$ 47</s> por só <b>R$ 19,90</b> no lançamento</p>
+    <a class="cta" href="#oferta">Quero cobrar certo</a>
+    <p class="microcopy">Acesso imediato no WhatsApp e e-mail • Pix ou cartão • Garantia de 7 dias</p>
+  </div>
+</section>
+
+<!-- ===== 5. IDENTIFICAÇÃO DA DOR ===== -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Se identifica?</p>
+    <h2>O serviço é bom. A conta que não fecha.</h2>
+    <p>Você é bom no que faz. O cliente elogia, indica, chama de novo. Mas na hora de fechar o mês, a sensação é de que trabalhou de graça. Olha se isso é você:</p>
+    <ul class="dor">
+      <li>Dá o preço <b>"de cabeça"</b> e depois descobre que o material comeu quase tudo</li>
+      <li>Paga a gasolina da obra <b>do próprio bolso</b> sem nem perceber</li>
+      <li>Quando o cliente fala <b>"tá caro"</b>, baixa o preço na hora — e se arrepende</li>
+      <li>Faz <b>"rapidinho"</b> de graça que vira meio dia de serviço</li>
+      <li>Ferramenta quebra e o conserto sai <b>do seu lucro</b></li>
+      <li>Trabalha mais que todo mundo e <b>guarda menos</b> que todo mundo</li>
+    </ul>
+    <p>Isso não é falta de serviço. É <b>preço montado no chute.</b> E chute, na construção, sempre erra pra baixo.</p>
+  </div>
+</section>
+
+<!-- ===== 6. APRESENTAÇÃO DA SOLUÇÃO ===== -->
+<section style="background:#EAEBE7;">
+  <div class="wrap">
+    <p class="eyebrow">A solução</p>
+    <h2>Preço não é chute. <span class="marca-amarela">É conta.</span></h2>
+    <p>O <b>Cobra Certo</b> pega o método que orçamentista profissional usa em obra grande e traduz pra linguagem de canteiro, em <b>mapas mentais que cabem na tela do seu celular.</b></p>
+    <p style="margin-top:12px;">Nada de curso de 40 horas. Cada mapa é <b>uma tela</b>: você bate o olho, segue as caixinhas com o dedo e sai com o preço montado — material, mão de obra, deslocamento, ferramenta e <b>a sua margem de lucro</b>, que é o que hoje tá ficando de fora.</p>
+    <div class="card" style="margin-top:20px;">
+      <p style="font-family:'Barlow Condensed';font-weight:800;text-transform:uppercase;font-size:18px;margin-bottom:6px;">A fórmula que você leva:</p>
+      <p style="font-weight:600;">Material (+10% de perda) + Mão de obra + Deslocamento + Ferramenta + <span class="marca-amarela">Margem de 20-30%</span> = seu preço</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 7. BENEFÍCIOS ===== -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow">O que muda pra você</p>
+    <h2>Do orçamento no susto pro orçamento no controle</h2>
+    <ul class="check">
+      <li><b>Monta o preço em minutos</b>, na frente do cliente se precisar — sem medo de esquecer custo</li>
+      <li><b>Nunca mais paga pra trabalhar:</b> gasolina, broca e imprevisto entram na conta, não no seu bolso</li>
+      <li><b>Resposta pronta pro "tá caro"</b> — você segura o preço sem perder o cliente</li>
+      <li><b>Orçamento por escrito em 2 minutos</b> com o modelo pronto: é só copiar, preencher e mandar no zap</li>
+      <li><b>Sabe quanto vale seu dia</b> — e para de aceitar diária que não paga suas contas</li>
+      <li><b>Aprende a recusar serviço ruim</b> e libera agenda pro serviço que dá lucro</li>
+      <li><b>Consulta na obra, sem internet:</b> o PDF fica salvo no seu celular pra sempre</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== conteúdo (o que vem dentro) ===== -->
+<section style="background:#EAEBE7;">
+  <div class="wrap">
+    <p class="eyebrow">Dentro do guia</p>
+    <h2>Os 7 mapas + 2 bônus</h2>
+    <div class="card">
+      <div class="mapa-item"><div class="n">1</div><div><h4>Os 5 erros que comem seu lucro</h4><p>Você vai se reconhecer em pelo menos 3 — e parar de cometer todos.</p></div></div>
+      <div class="mapa-item"><div class="n">2</div><div><h4>A fórmula do preço certo</h4><p>As 5 caixas que todo orçamento seu precisa somar, com exemplo em reais.</p></div></div>
+      <div class="mapa-item"><div class="n">3</div><div><h4>Quanto vale a sua diária</h4><p>A conta de 2 minutos que quase nenhum profissional fez na vida.</p></div></div>
+      <div class="mapa-item"><div class="n">4</div><div><h4>Como medir cada serviço</h4><p>Por m², por ponto, por peça ou por diária — quando usar cada um pra se proteger.</p></div></div>
+      <div class="mapa-item"><div class="n">5</div><div><h4>Como passar o orçamento</h4><p>Por escrito, com validade e sinal — inclui mensagem pronta pro WhatsApp.</p></div></div>
+      <div class="mapa-item"><div class="n">6</div><div><h4>O que responder no "tá caro"</h4><p>4 respostas decoradas que seguram seu preço sem perder o cliente.</p></div></div>
+      <div class="mapa-item"><div class="n">7</div><div><h4>Quando dizer NÃO ao serviço</h4><p>Os sinais do cliente e da obra que vão te dar prejuízo — antes de aceitar.</p></div></div>
+      <div class="mapa-item"><div class="n">B1</div><div><h4>Bônus: modelo de orçamento pronto</h4><p>É só preencher os colchetes e mandar. Vale pra qualquer ofício.</p></div></div>
+      <div class="mapa-item"><div class="n">B2</div><div><h4>Bônus: checklist antes de dar o preço</h4><p>8 perguntas de 1 minuto que evitam prejuízo antes de enviar o valor.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 8. PROVA SOCIAL ===== -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Quem já usa</p>
+    <h2>Profissional que faz conta, indica</h2>
+    <!-- INSERIR DEPOIMENTOS REAIS ANTES DE PUBLICAR — nunca publicar com placeholder -->
+    <div class="depo placeholder">
+      <div class="quem"><div class="foto">?</div><div><b>[Nome do cliente]</b><div class="oficio">[Ofício, cidade]</div></div></div>
+      <p>[INSERIR DEPOIMENTO 1 — foco em resultado: ex. quanto passou a cobrar a mais ou prejuízo que evitou]</p>
+    </div>
+    <div class="depo placeholder">
+      <div class="quem"><div class="foto">?</div><div><b>[Nome do cliente]</b><div class="oficio">[Ofício, cidade]</div></div></div>
+      <p>[INSERIR DEPOIMENTO 2 — foco em facilidade: ex. "abri na obra e montei o orçamento na hora"]</p>
+    </div>
+    <div class="depo placeholder">
+      <div class="quem"><div class="foto">?</div><div><b>[Nome do cliente]</b><div class="oficio">[Ofício, cidade]</div></div></div>
+      <p>[INSERIR DEPOIMENTO 3 — foco na objeção vencida: ex. "respondi o 'tá caro' e fechei mesmo assim"]</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 9. OFERTA ===== -->
+<section class="oferta" id="oferta">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--amarelo);">A oferta</p>
+    <h2 style="color:#fff;">Tudo isso por menos que uma lata de massa corrida</h2>
+    <div class="stack" style="margin-top:18px;">
+      <div class="linha"><span>✓ 7 mapas mentais Cobra Certo (PDF pra celular)</span><span>R$ 47</span></div>
+      <div class="linha"><span>✓ Bônus 1: modelo de orçamento pronto</span><span>R$ 17</span></div>
+      <div class="linha"><span>✓ Bônus 2: checklist antes de dar o preço</span><span>R$ 10</span></div>
+      <div class="linha total"><span>Valor de tudo</span><span style="color:#fff;">R$ 74</span></div>
+      <div class="hoje">
+        <s>R$ 74</s>
+        <b>R$ 19,90</b>
+        <small>pagamento único • Pix ou cartão • acesso imediato</small>
+      </div>
+    </div>
+    <a class="cta" style="margin-top:20px;" href="https://pay.kiwify.com.br/yTXhbaS" id="cta-checkout">Garantir por R$ 19,90</a>
+    <p class="microcopy" style="color:#8B8E97;">Chega no seu WhatsApp e e-mail na hora • Garantia de 7 dias</p>
+  </div>
+</section>
+
+<!-- ===== 10. QUEBRA DE OBJEÇÕES ===== -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Tá pensando aí...</p>
+    <h2>"Mas será que é pra mim?"</h2>
+    <details><summary>"Não tenho estudo, será que vou entender?"</summary><p>Foi feito exatamente pra você. Não tem fórmula de faculdade, não tem palavra técnica. É caixinha, seta e exemplo em reais — se você sabe somar no celular, você sabe usar o guia.</p></details>
+    <details><summary>"Já tentei aprender isso e não consegui"</summary><p>Provavelmente tentaram te ensinar com planilha e aula longa. Aqui é diferente: cada mapa é uma tela só, pra consultar na hora do orçamento — não pra estudar.</p></details>
+    <details><summary>"Meu cliente não paga mais caro"</summary><p>O guia não é sobre cobrar caro — é sobre não cobrar ERRADO. Tem mapa inteiro só de como responder o "tá caro" e como dar desconto sem sair no prejuízo.</p></details>
+    <details><summary>"R$ 19,90 é pouco, deve ser fraco"</summary><p>É barato porque é direto: 7 mapas, 2 bônus, zero enrolação. Um único orçamento montado certo já paga o guia — provavelmente no primeiro serviço da semana.</p></details>
+    <details><summary>"Não tenho tempo de estudar"</summary><p>Leitura completa: 15 minutos. Depois é consulta de 1 minuto na obra. Menos tempo que você gasta refazendo orçamento errado.</p></details>
+  </div>
+</section>
+
+<!-- ===== 11. GARANTIA ===== -->
+<section style="background:#EAEBE7;">
+  <div class="wrap">
+    <div class="card garantia">
+      <div class="selo"><b>7</b><span>dias</span></div>
+      <div>
+        <h2 style="font-size:22px;margin-bottom:6px;">Risco zero pra você</h2>
+        <p style="font-size:15px;">Abriu o guia e achou que não é pra você? Me chama em até 7 dias e <b>devolvo 100% do valor, sem pergunta e sem burocracia.</b> O risco fica todo do meu lado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 12. URGÊNCIA ===== -->
+<section class="urgencia">
+  <div class="wrap">
+    <h2 style="font-size:24px;">⚠ Preço de lançamento</h2>
+    <p>O Cobra Certo tá saindo por <b>R$ 19,90</b> só nesta fase de lançamento. Quando a primeira turma de compradores fechar, o preço sobe pro valor cheio de <b>R$ 47.</b> Quem entra agora, entra pelo menor preço que ele vai ter.</p>
+  </div>
+</section>
+
+<!-- ===== 13. FAQ ===== -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Perguntas frequentes</p>
+    <h2>Ficou alguma dúvida?</h2>
+    <details><summary>Como eu recebo o material?</summary><p>Na hora. Pagou, o PDF chega no seu e-mail e no WhatsApp cadastrado. É só salvar no celular — funciona até sem internet depois.</p></details>
+    <details><summary>Serve pro meu ofício?</summary><p>Sim. A fórmula do preço é a mesma pra pintor, eletricista, pedreiro, carpinteiro, azulejista, gesseiro e qualquer serviço de obra. O Mapa 4 mostra como cada ofício mede seu serviço.</p></details>
+    <details><summary>Preciso de aplicativo ou computador?</summary><p>Não. É um PDF feito pra tela do celular: letra grande, uma tela por mapa. Abre em qualquer aparelho, direto do WhatsApp.</p></details>
+    <details><summary>Quanto tempo leva pra ver resultado?</summary><p>No primeiro orçamento que você montar com a fórmula. É leitura de 15 minutos e uso imediato.</p></details>
+    <details><summary>Quais as formas de pagamento?</summary><p>Pix (acesso na hora) ou cartão de crédito. Pagamento único de R$ 19,90 — sem mensalidade.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Garantia de 7 dias: devolvo 100% do valor sem perguntar o motivo. Você não corre risco nenhum.</p></details>
+    <details><summary>Tem suporte se eu tiver dúvida?</summary><p>Tem. Junto com o material você recebe o contato de suporte no WhatsApp pra qualquer dúvida de acesso.</p></details>
+  </div>
+</section>
+
+<!-- ===== 14. CTA FINAL ===== -->
+<section class="hero" style="padding:44px 0;">
+  <div class="wrap">
+    <h2 style="color:#fff;">No próximo orçamento, você vai chutar <span style="color:var(--amarelo);">ou vai cobrar certo?</span></h2>
+    <p class="sub">Daqui a uma semana vai aparecer serviço novo. Você pode dar o preço no susto, como sempre — ou abrir o mapa, somar as 5 caixas e mandar um orçamento de profissional. <b>R$ 19,90 decide isso hoje.</b></p>
+    <a class="cta" href="https://pay.kiwify.com.br/yTXhbaS" style="margin-top:16px;">Quero o Cobra Certo agora</a>
+    <p class="microcopy" style="color:#8B8E97;">Acesso imediato • Garantia de 7 dias • Pagamento único</p>
+  </div>
+</section>
+
+<!-- ===== 15. PS ===== -->
+<section>
+  <div class="wrap ps">
+    <p><b>P.S.</b> — Faz a conta: se o guia te fizer cobrar <b>R$ 50 a mais</b> num único serviço (e vai fazer mais que isso), ele já se pagou duas vezes. E ainda tem 7 dias de garantia total. O único jeito de sair perdendo é continuar dando preço no chute.</p>
+    <p style="margin-top:12px;"><b>P.S. 2</b> — O preço de R$ 19,90 é da fase de lançamento. Depois vai pra R$ 47, sem aviso. Se você chegou até aqui, é porque a conta do fim do mês não tá fechando — <a href="https://pay.kiwify.com.br/yTXhbaS" style="color:var(--preto);font-weight:800;">resolve isso agora por menos de vinte reais.</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b style="color:#fff;">COBRA CERTO</b> — guia visual de precificação pra profissionais de obra.</p>
+    <p style="margin-top:8px;">Este produto não garante resultados financeiros específicos: os exemplos são didáticos e o resultado depende da aplicação por cada profissional. Pagamento processado com segurança pela Kiwify. Ao comprar, você concorda com o tratamento dos seus dados conforme a LGPD para fins de entrega do produto e suporte.</p>
+    <p style="margin-top:8px;">contato/suporte: [seu-email@dominio.com.br]</p>
+  </div>
+</footer>
+
+<div class="barra-fixa">
+  <div class="p"><s style="color:#7A7D86;">R$ 47</s> <b>R$ 19,90</b></div>
+  <a href="https://pay.kiwify.com.br/yTXhbaS" id="cta-barra">Quero cobrar certo</a>
+</div>
+
+<script>
+  // Evento de conversão no clique do CTA (Google Ads) — ajuste o send_to com o rótulo da sua conversão
+  document.querySelectorAll('a[href="https://pay.kiwify.com.br/yTXhbaS"]').forEach(function(el){
+    el.addEventListener('click', function(){
+      gtag('event', 'conversion', {'send_to': 'AW-18253790282/SEU_ROTULO_DE_CONVERSAO'});
+      if (window.fbq) fbq('track', 'InitiateCheckout');
+    });
+  });
+</script>
+<!-- PIXEL META: cole aqui o código base do seu Pixel antes de rodar tráfego -->
+</body>
+</html>
